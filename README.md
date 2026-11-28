@@ -1,2 +1,2 @@
-# ast-diagnost
+# astanadiag
 Проф диагностика
